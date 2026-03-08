@@ -1,0 +1,165 @@
+/* styles.css */
+
+/* Общие стили для всей страницы */
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    background: linear-gradient(145deg, #fceaea 0%, #ffd9d9 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #4a4a4a;
+    box-sizing: border-box;
+}
+
+/* Стили для заголовка */
+h1 {
+    font-size: 2.5rem;
+    color: #b3455b;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+    margin-bottom: 10px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Стили для основного текста (параграфа) */
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 25px;
+    border-radius: 50px 20px 50px 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(180, 70, 70, 0.15);
+    border: 2px dashed #ffa5a5;
+    animation: slideUp 1.2s ease-out;
+}
+
+/* Стили для картинки */
+img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 30px 10px 30px 10px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border: 5px solid white;
+    margin: 20px 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 40px rgba(200, 100, 100, 0.3);
+}
+
+/* Стили для кнопки */
+button {
+    background-color: #ff8a9c;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 60px 20px 60px 20px;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #b84a5a, 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    margin: 25px 0 15px 0;
+    border: 2px solid #fff3e6;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #ff6f83;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #b84a5a, 0 12px 20px rgba(255, 120, 140, 0.4);
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #b84a5a, 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для блока с сюрпризом - изначально скрыт */
+.surprise {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #c94f4f;
+    background-color: #fff0f0;
+    padding: 20px 40px;
+    border-radius: 40px 10px 40px 10px;
+    margin-top: 30px;
+    max-width: 400px;
+    border: 3px solid #ffc1c1;
+    box-shadow: 0 0 25px #ffb6b6;
+    display: none; /* Важно: скрыто по умолчанию */
+    animation: pulse 2s infinite;
+}
+
+/* Класс для показа сюрприза */
+.surprise.show {
+    display: block; /* Показываем блок */
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 20px #ffa5a5;
+    }
+    50% {
+        transform: scale(1.02);
+        box-shadow: 0 0 40px #ff6f83;
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 20px #ffa5a5;
+    }
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 1rem;
+        padding: 15px;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 12px 25px;
+    }
+
+    .surprise {
+        font-size: 1.5rem;
+        padding: 15px 25px;
+    }
+}

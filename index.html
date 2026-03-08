@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> 🌹 Поздравления с 8 марта 🌹</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>🌷 Дорогая мама, с 8 марта! 🌷</h1>
+<p>🌸 Я хочу, чтоб в твоей жизни настало бесконечное счастье и настоящее здоровье 🌸  Спасибо, мама, спасибо за всё! Спасибо за каждую частичку любви, которую ты отдала для меня, и за то счастье, которое пронзило меня 🌸</p>
+
+<img src="Цветына8МартаБесплатноБезСмсСообщенийБезВирусовНа8МартаДляМамыЯНЕЗНАЮЧТОДАЛЬШЕПИСАТЬТАКЧТОЧИТАЙТЕЭТО.jpg">
+
+<button id="surpriseBtn">💐 Открыть сюрприз 💐</button>
+
+<div class="surprise" id="surpriseMessage">
+    🌹 Ты самая красивая! 🌹
+</div>
+
+<!-- Добавляем JavaScript для работы кнопки -->
+<script>
+    // Ждем, когда загрузится вся страница
+    document.addEventListener('DOMContentLoaded', function() {
+        // Находим кнопку и блок с сюрпризом
+        const button = document.getElementById('surpriseBtn');
+        const surprise = document.getElementById('surpriseMessage');
+
+        // Добавляем обработчик клика на кнопку
+        button.addEventListener('click', function() {
+            // Переключаем класс show (показать/скрыть)
+            surprise.classList.toggle('show');
+
+            // Меняем текст на кнопке в зависимости от состояния
+            if (surprise.classList.contains('show')) {
+                button.textContent = '💐 Скрыть сюрприз 💐';
+            } else {
+                button.textContent = '💐 Открыть сюрприз 💐';
+            }
+
+            // Добавляем небольшую анимацию при клике
+            button.style.transform = 'scale(0.95)';
+            setTimeout(function() {
+                button.style.transform = 'scale(1)';
+            }, 100);
+        });
+    });
+</script>
+
+</body>
+</html>
